@@ -1,9 +1,9 @@
-To achieve the maximum level of conversion, you need to analyze a whole bunch of important statistics. It’s necessary to know traffic sources, scroll depth, understand which website elements users click the most often, and monitor usability. Based on this information you can develop an action plan to increase conversion.
+To achieve the maximum level of conversion, you need to analyze a whole bunch of important statistics. It’s necessary to know traffic sources, scroll depth, understand which website elements users click the most often, and monitor usability. Based on this information you can develop an action plan to increase conversion rate.
 
 [Plerdy](https://www.plerdy.com/) is designed to automatically collect all data that can show how to grow conversion. Users get access to a click heatmap and SEO alerts. With this tool, you can also create smart pop-up forms without the help of developers. Plerdy’s script takes only 30-40 seconds to add and doesn’t slow down websites.
 
 ## What Do Plerdy Users Get?
-The functionality of this service includes 3 components: a click heatmap, pop-up forms, and SEO alerts.
+The functionality of this service includes 4 components: a click heatmap, session recordings, pop-up forms, and SEO alerts.
 
 ## Plerdy Heatmap
 A click [heatmap](https://www.plerdy.com/heatmap/) is a tool that shows how users behave when they visit a web page. This data reflects the most often clicked elements, scroll depth, popular parts of the page, and click sequence.
@@ -15,7 +15,7 @@ A click [heatmap](https://www.plerdy.com/heatmap/) is a tool that shows how user
 * Information on clicks is displayed directly on your website
 * The script filters out insignificant clicks (e.g., clicks on blind zones)
 * Statistics can be grouped by certain characteristics (e.g., If you choose device type, the statistics will separate clicks made on mobile devices and PCs)
-Using this map, you can find flaws in your website design, improve the overall usability, reduce bounce rate, and increase conversion.
+Using this map, you can find flaws in your website design, improve the overall usability, reduce bounce rate, and increase conversion rate.
 
 ## Session Recordings
 [Session replay software](https://www.plerdy.com/user-session-recordings/) is a user behavior analytics tool that records what people do on a website. With such videos, you can see how visitors navigate and replay their important decisions to notice every move and action.
